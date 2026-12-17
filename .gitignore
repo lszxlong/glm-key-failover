@@ -1,0 +1,12 @@
+# 本机的 key 配置、冷却状态和调试日志，永远不要提交
+keyrouter.json
+keyrouter.state.json
+keyrouter.debug.log
+
+.env
+.env.*
+*.key
+*.pem
+
+.DS_Store
+node_modules/
